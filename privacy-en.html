@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header class="hero">
+    <header class="hero" id="top">
       <div class="brand" aria-label="Lernio Kids">
         <div class="brand-icon">
           <img src="app-icon.png" alt="Lernio Kids Logo" />
@@ -28,10 +28,10 @@
         account, and no external tracking services.
       </p>
       <div class="badge-row" aria-label="Privacy benefits">
-        <span class="badge">No ads</span>
-        <span class="badge">No login</span>
-        <span class="badge">Works offline</span>
-        <span class="badge">No analytics</span>
+        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 4l16 16"/></svg><span>No ads</span></span>
+        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/><path d="M3 3l18 18"/></svg><span>No login</span></span>
+        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0"/><path d="M5.5 12.5a10 10 0 0 1 13 0"/><path d="M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r="1"/><path d="M3 3l18 18"/></svg><span>Works offline</span></span>
+        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/><path d="M3 3l18 18"/></svg><span>No analytics</span></span>
       </div>
       <details class="language-menu">
         <summary>Language: English</summary>
@@ -39,26 +39,31 @@
           <a href="index.html">Deutsch</a>
           <a href="privacy-en.html" aria-current="page">English</a>
           <a href="privacy-ar.html" dir="rtl">العربية</a>
+          <a href="privacy-ku.html">Kurdî</a>
         </nav>
       </details>
     </header>
 
     <main>
       <div class="summary">
-        <div class="summary-mark" aria-hidden="true">OK</div>
+        <div class="summary-mark" aria-hidden="true">✓</div>
         <div>
-          <h2>Short version: Lernio Kids does not collect personal data</h2>
+          <h2>Short version: the app does not send your information to us</h2>
           <p>
-            The app stores only local settings and learning progress on the
-            device. This data is not transmitted to us, to servers, or to third
-            parties.
+            Profiles, learning progress, and drawings are saved on the device.
+            The app does not offer its own backup. If Android device backup is
+            turned on, Android may back up app data automatically.
           </p>
         </div>
       </div>
 
+      <p class="version-note">
+        Note: This policy also describes features available from version 1.1.0, such as the math task before the parent info and before profile changes. Older versions do not include these features yet.
+      </p>
+
       <div class="meta" aria-label="Document information">
         <div><strong>App</strong><span>Lernio Kids</span></div>
-        <div><strong>Last updated</strong><span>July 9, 2026</span></div>
+        <div><strong>Last updated</strong><span>December 1, 2026</span></div>
         <div><strong>Contact</strong><span>rewarkhalil2@gmail.com</span></div>
       </div>
 
@@ -71,88 +76,176 @@
             <h3>Contact</h3>
           </div>
           <p>
+            Lernio Kids is developed by Rewar Khalil.
+          </p>
+          <p>
             If you have questions about privacy for the app
             <strong>Lernio Kids</strong>, you can contact us at:
             <a href="mailto:rewarkhalil2@gmail.com">rewarkhalil2@gmail.com</a>.
+            If you write to us, we use your email address and your message only to
+            answer your request.
+            We keep emails only as long as needed to handle the request or as required by legal obligations. After that, we delete them.
           </p>
         </section>
 
         <section>
           <div class="section-title">
             <div class="section-num">2</div>
-            <h3>What data does the app process?</h3>
+            <h3>What data does the app save?</h3>
           </div>
           <p>
-            Lernio Kids does not collect personal data such as a child's name,
-            email address, phone number, or location. The app does not transmit
-            usage data to us or to third parties.
+            There is no user account. The app does not ask for an email address,
+            phone number, or location. It saves the following on the device:
           </p>
-          <p>The app stores only local information on the device, such as:</p>
-          <ul>
-            <li>selected language</li>
-            <li>collected stars and unlocked stickers</li>
-            <li>progress in learning modules</li>
-            <li>local wishes for planned modules</li>
-            <li>preferred category and difficulty level</li>
+          <ul class="data-list">
+            <li><span class="data-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c1-3.5 3.5-5.5 6.5-5.5s5.5 2 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14c2.3.2 3.8 1.8 4.5 4.5"/></svg></span><span>
+              up to four child profiles with age, avatar, and an optional name
+            </span></li>
+            <li><span class="data-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3z"/></svg></span><span>
+              learning progress, stars, crystals, stickers, and unlocked content
+            </span></li>
+            <li><span class="data-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.5 3.5l2 2L10 16l-3 1 1-3L18.5 3.5z"/><path d="M6 20c-1.7 0-3-.8-3-2.5 0-1.5 1.2-2 1.2-3"/></svg></span><span>drawings inside the app</span></li>
+            <li><span class="data-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></span><span>selected language, settings, and wishes</span></li>
           </ul>
+          <p>
+            Age is used to choose a suitable difficulty. A name is not required,
+            and you can use a nickname instead. The app does not send this data
+            to us.
+          </p>
         </section>
 
         <section>
           <div class="section-title">
             <div class="section-num">3</div>
-            <h3>No ads, no tracking, no external services</h3>
+            <h3>How is the data protected?</h3>
           </div>
           <p>
-            Lernio Kids does not show ads, does not include in-app purchases,
-            and does not use analytics, tracking, or advertising SDKs.
+            The app keeps its data in its own app storage on the device. Android normally protects this storage from access by other apps. The app does not send the data to us. The app does not use additional encryption of its own.
           </p>
-          <ul class="no-list">
-            <li>no advertising networks</li>
-            <li>no personalized ads</li>
-            <li>no Google Analytics or Firebase Analytics</li>
-            <li>no Facebook SDK or Meta Pixel</li>
-            <li>no external crash reporting</li>
-          </ul>
+          <p>
+            Pictures in the gallery are kept outside this app storage. We recommend protecting the device with a screen lock.
+          </p>
         </section>
 
         <section>
           <div class="section-title">
             <div class="section-num">4</div>
-            <h3>Offline content and permissions</h3>
+            <h3>Android device backup</h3>
           </div>
           <p>
-            Images, sounds, and learning content are included as app assets. An
-            internet connection is not required to use the learning features.
-            The app does not require sensitive permissions such as location,
-            camera, microphone, or contacts.
+            The app does not offer its own backup. If Android device backup is
+            turned on, Android may back up app data automatically, for example
+            to the Google account used on the device, or transfer it when you
+            move to another device. We have no access to this backup. You can
+            manage it in the device settings. The terms and privacy information
+            of the respective provider apply.
           </p>
         </section>
 
         <section>
           <div class="section-title">
             <div class="section-num">5</div>
-            <h3>Children and privacy</h3>
+            <h3>Saving pictures and permissions</h3>
           </div>
           <p>
-            The app is designed for children and intentionally avoids collecting
-            data. Parents can use the app without creating an account for their
-            child. Because no personal data from children is collected or
-            transmitted, no profiles about children are created.
+            A drawing is saved to the gallery only when the save button is
+            tapped. The app does not send the picture to us. Other apps on the
+            device, for example a photo app with cloud backup turned on, may
+            process gallery pictures according to their own settings.
+          </p>
+          <p>
+            On Android 9 and older, the app asks for the storage permission to
+            save a picture. From Android 10, no such request is needed. The app
+            does not request access to location, camera, microphone, or
+            contacts. The published app does not request the internet permission
+            either.
           </p>
         </section>
 
         <section>
           <div class="section-title">
             <div class="section-num">6</div>
-            <h3>Deleting local data and changes</h3>
+            <h3>No ads and no tracking</h3>
           </div>
           <p>
-            Local app data can be removed by uninstalling the app or by deleting
-            the app data in the device settings. This privacy policy may be
-            updated if app features or legal requirements change.
+            Lernio Kids does not show ads, does not include in-app purchases,
+            and does not use analytics, tracking, or advertising SDKs. Images,
+            sounds, and learning content are included in the app. An internet
+            connection is not required for the learning features. Crystals are
+            earned only by learning and cannot be bought.
+          </p>
+          <ul class="no-list">
+            <li>no advertising networks</li>
+            <li>no personalized ads</li>
+            <li>no Google Analytics or Firebase Analytics</li>
+            <li>no Facebook SDK or Meta Pixel</li>
+            <li>no external crash reporting SDK in the app</li>
+          </ul>
+        </section>
+
+        <section>
+          <div class="section-title">
+            <div class="section-num">7</div>
+            <h3>Children and parents</h3>
+          </div>
+          <p>
+            The app is designed for children and intentionally uses little data.
+            Child profiles keep progress separate and adjust the difficulty.
+            Before opening the parent info, and before adding, editing, or
+            deleting a profile, the app shows a math task. The first profile can
+            be created without a task. The answer is not saved. The task is
+            meant to prevent accidental changes by young children and is not a
+            secure access protection.
+          </p>
+        </section>
+
+        <section>
+          <div class="section-title">
+            <div class="section-num">8</div>
+            <h3>Link to this privacy page</h3>
+          </div>
+          <p>
+            The link in the parent info opens this page in the browser. The page
+            is hosted on GitHub Pages. When it is visited, GitHub processes
+            technical data, in particular the IP address, for purposes including
+            security. More information is available in the
+            <a
+              href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+              >GitHub Privacy Statement</a
+            >.
+          </p>
+        </section>
+
+        <section>
+          <div class="section-title">
+            <div class="section-num">9</div>
+            <h3>Retention, deletion, and changes</h3>
+          </div>
+          <p>
+            App data stays on the device until it is replaced by new information or deleted, for example by deleting a profile or the app data, or by uninstalling the app. The app has no automatic deletion period.
+          </p>
+          <p>
+            Deleting a profile in the app also removes its learning progress,
+            rewards, and drawings saved inside the app. The last remaining
+            profile cannot be deleted in the app. You can remove all local app
+            data in the device settings or by uninstalling the app.
+          </p>
+          <p>
+            This does not delete pictures that were saved to the gallery. You
+            can remove them in the gallery. Existing Android backups are managed
+            separately, and data may be restored from them.
+          </p>
+          <p>
+            This privacy policy may be updated if app features or legal
+            requirements change.
           </p>
         </section>
       </article>
+
+      <a class="to-top" href="#top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>
+        Back to top
+      </a>
 
       <footer>
         <p>

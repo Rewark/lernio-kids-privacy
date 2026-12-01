@@ -84,7 +84,9 @@ body {
   opacity: 0.84;
 }
 
+/* Arabic script needs a larger size to stay readable. */
 [dir="rtl"] .brand-copy span {
+  font-size: 16px;
   letter-spacing: 0;
 }
 
@@ -294,10 +296,6 @@ section + section { margin-top: 30px; }
   border-bottom: 2px solid var(--line);
 }
 
-[dir="rtl"] .section-title {
-  flex-direction: row-reverse;
-}
-
 .section-num {
   width: 32px;
   height: 32px;
@@ -346,7 +344,7 @@ li {
 li:last-child { border-bottom: 0; }
 
 li::before {
-  content: "OK";
+  content: "✓";
   position: absolute;
   left: 0;
   top: 9px;
@@ -356,8 +354,9 @@ li::before {
   place-items: center;
   border-radius: 6px;
   background: var(--green-soft);
-  color: var(--green);
-  font-size: 9px;
+  color: #2e6b3e;
+  font-size: 13px;
+  line-height: 1;
   font-weight: 900;
 }
 
@@ -367,7 +366,7 @@ li::before {
 }
 
 .no-list li { color: var(--muted); }
-.no-list li::before { content: "NO"; background: var(--red-soft); color: var(--red); }
+.no-list li::before { content: "✕"; background: var(--red-soft); color: var(--red); }
 
 .contact-box {
   border: 1px solid #ffd0aa;
@@ -400,4 +399,164 @@ footer { margin-top: 32px; color: var(--muted); text-align: center; font-size: 1
   .brand-icon img { width: 56px; height: 56px; border-radius: 16px; }
   .brand-copy strong { font-size: 25px; }
   .summary { padding: 16px; }
+}
+
+/* Declared last so that it also applies on narrow screens. */
+[dir="rtl"] .language-menu summary {
+  font-size: 16px;
+}
+
+/* Long words such as "Datenschutzerklärung" must fit on 320px screens. */
+@media (max-width: 359px) {
+  h1 { font-size: 25px; }
+  h2 { font-size: 22px; }
+}
+
+/* Rounded header with soft circles in the corners, away from the text. */
+.hero {
+  background:
+    radial-gradient(circle 120px at 100% 0, rgba(255, 190, 120, 0.55) 98%, transparent 100%),
+    radial-gradient(circle 70px at 0 100%, rgba(214, 96, 28, 0.35) 98%, transparent 100%),
+    radial-gradient(circle at 20% 10%, rgba(255, 255, 255, 0.38), transparent 28%),
+    linear-gradient(135deg, #ffab5e 0%, #ff8c42 58%, #e8722a 100%);
+  border-radius: 0 0 36px 36px;
+}
+
+/* The four promises as small cards. */
+.badge-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 0;
+  border-radius: 16px;
+  background: #fff;
+  color: #26313d;
+  padding: 10px;
+  line-height: 1.25;
+  text-align: start;
+  box-shadow: 0 8px 20px rgba(105, 50, 20, 0.14);
+}
+
+.badge svg {
+  flex: 0 0 auto;
+  width: 34px;
+  height: 34px;
+  padding: 7px;
+  border-radius: 10px;
+  background: #ffe6d1;
+  color: var(--orange-dark);
+}
+
+@media (min-width: 700px) {
+  .badge-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* The short version stands out as the most important statement. */
+.summary {
+  border: 0;
+  border-radius: 24px;
+  background: #2e6b3e;
+}
+
+.summary h2 { color: #fff; }
+.summary p { color: #eaf6ec; }
+
+.summary-mark {
+  background: #eaf6ec;
+  color: #2e6b3e;
+}
+
+.meta {
+  border-radius: 20px;
+}
+
+.meta div {
+  border-radius: 14px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Phones: app and date side by side, contact below. */
+@media (max-width: 620px) {
+  .meta { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 10px; }
+  .meta div:last-child { grid-column: 1 / -1; }
+  .meta strong, .meta span { font-size: 14px; }
+}
+
+.panel { border-radius: 26px; }
+
+.section-num {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 15px;
+}
+
+/* Stored data as cards with icons instead of check marks. */
+.data-list {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.data-list li,
+[dir="rtl"] .data-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 0;
+  border-radius: 16px;
+  background: var(--bg);
+}
+
+.data-list li::before { content: none; }
+
+.data-icon {
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #ffe6d1;
+  color: var(--orange-dark);
+}
+
+.data-icon svg { width: 22px; height: 22px; }
+
+.to-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  min-height: 48px;
+  margin: 28px auto 0;
+  padding: 0 22px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(105, 70, 38, 0.1);
+  text-decoration: none;
+}
+
+.to-top svg { width: 18px; height: 18px; }
+
+.version-note {
+  margin: 0 0 18px;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--orange-soft);
+  color: var(--text);
+  font-size: 15px;
 }
